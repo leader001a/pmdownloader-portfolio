@@ -52,7 +52,7 @@
 ## AI 개발 프로세스
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[요구사항 정의] --> B[설계안·목업 제시<br/>메인 에이전트]
     B --> C{사용자 결정}
     C --> D[구현<br/>서브에이전트 병렬<br/>git 워크트리]
